@@ -1,0 +1,22 @@
+{
+  "name": "SimCopilot EDUVESA V7.0.5 — Control remoto y algoritmos",
+  "short_name": "SimCopilot",
+  "description": "Simulador PALS y NRP con 65 escenarios, panel instructor remoto y secuencia algorítmica.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07141f",
+  "theme_color": "#07141f",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

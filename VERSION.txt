@@ -1,0 +1,4 @@
+SimCopilot EDUVESA V70.5
+65 escenarios PALS y NRP
+Control remoto de instructor entre dos dispositivos
+Secuencias NRP y PALS por fases
